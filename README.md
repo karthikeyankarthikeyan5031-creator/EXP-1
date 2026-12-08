@@ -1,4 +1,9 @@
 # EXP-1
+Name:Karthikeyan R
+Date:04.12.2026
+Reg.NO:26018965
+Batch/Section:26ODJ084
+
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
